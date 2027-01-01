@@ -18,24 +18,24 @@ execute positioned ~ ~1 ~ if block ~ ~ ~ #timber:leaves if predicate timber:bloc
 execute positioned ~ ~-1 ~ if block ~ ~ ~ #timber:leaves if predicate timber:block/leaf run function timber:algorithm/tree/leaf_found
 
 scoreboard players operation y timber = @s timber
-execute positioned ~ ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~ ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
+execute positioned ~ ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~ ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~ ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~ ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~ ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
 scoreboard players add y timber 1
-execute positioned ~ ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~ ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~ ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
-execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log
+execute positioned ~ ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~ ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~ ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~1 ~ if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~1 ~1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
+execute positioned ~-1 ~1 ~-1 if block ~ ~ ~ #minecraft:logs unless entity @e[type=minecraft:marker,tag=timber_log,distance=...1,limit=1] run function timber:algorithm/tree/log with storage timber:job wood
 execute if score mangrove timber matches 1 run function timber:algorithm/tree/expand_roots
 # downwards not below the mined block (neighbors that are only connected by their crowns), except with "Chop Down"
 scoreboard players operation y timber = @s timber

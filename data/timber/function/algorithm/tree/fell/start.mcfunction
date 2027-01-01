@@ -23,5 +23,6 @@ execute unless score destroy_roots timber matches 1.. run kill @e[type=minecraft
 # only the first blocks break with sound and particles, hundreds at once are noise and lag for the players nearby
 scoreboard players set effects timber 200
 scoreboard players set buffer timber 0
+scoreboard players set shears timber 0
 scoreboard players set job timber 2
 function timber:algorithm/tree/fell/tick

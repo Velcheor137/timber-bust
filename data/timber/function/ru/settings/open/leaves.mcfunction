@@ -1,0 +1,7 @@
+# Russian copy of timber:settings/open/leaves, keep both the same
+# opens the "Min. Leaves" slider with the current value
+# only reachable for admins, so the trigger gets enabled only for them
+scoreboard players enable @s TimberSetLeaves
+data modify storage timber:settings dialog set value {"type":"minecraft:notice","title":"Настройки Timber / Мин. листвы","external_title":"Timber: мин. листвы","body":{"type":"minecraft:plain_message","contents":["",{"text":"Деревом считается то, у чего в двух блоках от ствола есть хотя бы столько природной листвы."},"\n\n",{"text":"По умолчанию: 6","color":"gray"}],"width":300},"inputs":[{"type":"minecraft:number_range","key":"min_leaves_found","width":300,"label":["",{"text":"Мин. листвы","hover_event":{"action":"show_text","value":["",{"text":"По умолчанию: 6"},{"text":"\n\nДеревом считается то, у чего в двух блоках от ствола есть хотя бы столько природной листвы."}]}}],"start":0,"end":30,"step":1,"initial":0}],"can_close_with_escape":true,"pause":false,"after_action":"none","action":{"label":{"translate":"gui.back"},"width":300,"action":{"type":"minecraft:dynamic/run_command","template":"trigger TimberSetLeaves set 1$(min_leaves_found)"}}}
+execute store result storage timber:settings dialog.inputs[0].initial float 1 run scoreboard players get min_leaves_found timber
+function timber:settings/show with storage timber:settings

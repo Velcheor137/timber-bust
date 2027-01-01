@@ -5,6 +5,7 @@ kill @e[type=minecraft:marker,tag=timber_root,tag=!timber_destroy]
 kill @e[type=minecraft:marker,tag=timber_leaves_found]
 
 # reset
+data remove storage timber:job wood
 scoreboard players set leaves_found timber 0
 scoreboard players set leaf_faces timber 0
 scoreboard players set log_columns timber 0

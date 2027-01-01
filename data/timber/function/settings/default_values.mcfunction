@@ -2,6 +2,8 @@
 execute unless score standing timber = standing timber run scoreboard players set standing timber 1
 execute unless score sneaking timber = sneaking timber run scoreboard players set sneaking timber 0
 execute unless score destroy_leaves timber = destroy_leaves timber run scoreboard players set destroy_leaves timber 1
+execute unless score leaf_blocks timber = leaf_blocks timber run scoreboard players set leaf_blocks timber 0
+execute unless score russian timber = russian timber run scoreboard players set russian timber 0
 execute unless score plant_sapling timber = plant_sapling timber run scoreboard players set plant_sapling timber 0
 execute unless score destroy_roots timber = destroy_roots timber run scoreboard players set destroy_roots timber 1
 execute unless score start_chop_on_root timber = start_chop_on_root timber run scoreboard players set start_chop_on_root timber 1

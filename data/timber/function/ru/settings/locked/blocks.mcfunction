@@ -1,0 +1,4 @@
+# Russian copy of timber:settings/locked/blocks, keep both the same
+# shown instead of the slider while Chop Slowly is disabled
+data modify storage timber:settings dialog set value {"type":"minecraft:multi_action","title":"Настройки Timber / Блоков за удар","external_title":"Timber: блоков за удар","inputs":[],"can_close_with_escape":true,"pause":false,"after_action":"none","columns":1,"actions":[{"label":{"translate":"options.generic_value","with":[{"text":"Блоков за удар"},{"translate":"filled_map.locked","color":"gray"}]},"width":300,"tooltip":["",{"text":"Работает только с «Рубить медленно».","color":"red"}]}],"exit_action":{"label":{"translate":"gui.back"},"width":300,"action":{"type":"minecraft:run_command","command":"trigger TimberSettings set 1"}}}
+function timber:settings/show with storage timber:settings

@@ -13,6 +13,8 @@ function timber:job/end
 data remove storage timber:job tool
 data remove storage timber:job buffer
 data remove storage timber:job tool_now
+data remove storage timber:job wood
+data remove storage timber:job mined
 
 # remove stored data
 data remove storage timber:settings dialog

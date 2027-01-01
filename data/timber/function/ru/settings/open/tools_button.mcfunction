@@ -1,0 +1,3 @@
+# Russian copy of timber:settings/open/tools_button, keep both the same
+$execute if score $(holder) timber matches 1 run data modify storage timber:settings dialog.actions append value {"label":{"translate":"options.generic_value","with":[{"text":"$(label)"},{"translate":"options.on","color":"green"}]},"width":200,"action":{"type":"minecraft:run_command","command":"trigger TimberSettings set $(code)"}}
+$execute unless score $(holder) timber matches 1 run data modify storage timber:settings dialog.actions append value {"label":{"translate":"options.generic_value","with":[{"text":"$(label)"},{"translate":"options.off","color":"red"}]},"width":200,"action":{"type":"minecraft:run_command","command":"trigger TimberSettings set $(code)"}}

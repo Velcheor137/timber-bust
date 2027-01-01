@@ -7,21 +7,19 @@
     "contents": [
       "",
       {
-        "text": "Timber Bust v1.0.0, a fork of Timber v8.1.1 by Moggla",
+        "text": "Timber Bust v1.1.0, a fork of Timber v8.1.1 by Moggla",
         "color": "#724E21"
       },
       "\n\n",
       {
-        "text": "The Timber Datapack allows you to instantly chop down a tree just by breaking one log with any axe."
+        "text": "Сломайте топором одно бревно, и упадёт всё дерево. Если ломать крадучись, по умолчанию дерево не рубится."
       },
       "\n\n",
       {
-        "text": "By default, sneaking while breaking will not chop the tree."
+        "text": "Break one log with any axe and the whole tree comes down. By default, sneaking while breaking will not chop the tree.",
+        "color": "gray"
       },
       "\n\n",
-      {
-        "text": "Every player can use "
-      },
       {
         "text": "/trigger TimberToggle",
         "color": "blue",
@@ -29,9 +27,6 @@
           "action": "suggest_command",
           "command": "/trigger TimberToggle"
         }
-      },
-      {
-        "text": " or the button below to individually turn the datapack on or off."
       }
     ],
     "width": 300
@@ -41,30 +36,33 @@
   "pause": false,
   "actions": [
     {
-      "label": "Check for New Updates",
+      "label": "Обновления / Updates",
       "action": {
         "type": "minecraft:open_url",
         "url": "https://github.com/Velcheor137/timber-bust/releases"
-      }
+      },
+      "width": 200
     },
     {
-      "label": "Settings",
+      "label": "Настройки / Settings",
       "tooltip": {
-        "text": "Requires the tag timber_admin.",
+        "text": "Нужен тег timber_admin. / Requires the tag timber_admin.",
         "color": "gray"
       },
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger TimberToggle set 2"
-      }
+      },
+      "width": 200
     },
     {
-      "label": "Toggle Timber for Me",
-      "tooltip": "Turns the datapack on or off for you only.",
+      "label": "Вкл. / выкл. для меня / Toggle",
+      "tooltip": "Включает или выключает датапак только для вас. / Turns the datapack on or off for you only.",
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger TimberToggle set 3"
-      }
+      },
+      "width": 200
     }
   ],
   "after_action": "none",
