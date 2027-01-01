@@ -21,10 +21,10 @@ execute positioned ~ ~1 ~ unless entity @e[type=minecraft:marker,tag=timber_leav
 execute positioned ~ ~-1 ~ unless entity @e[type=minecraft:marker,tag=timber_leaves_found,distance=...1,sort=nearest,limit=1] if predicate timber:block/cap run summon marker ~ ~ ~ {Tags:["timber_leaves_found"]}
 
 # mark block that will get destroyed
-execute if score durability_okay timber matches 1.. if score tree_size timber < max_tree_size timber run summon marker ~ ~ ~ {Tags:["timber_stem"]}
+execute if score durability_okay timber matches 1.. if score tree_size timber < max_fungus_size timber run summon marker ~ ~ ~ {Tags:["timber_stem"]}
 
 # search for next stem
-execute if score durability_okay timber matches 1.. if score tree_size timber < max_tree_size timber run function timber:algorithm/fungus/search
+execute if score durability_okay timber matches 1.. if score tree_size timber < max_fungus_size timber run function timber:algorithm/fungus/search
 
 # destroy cap (always)
 execute run scoreboard players set leaf_distance timber 0

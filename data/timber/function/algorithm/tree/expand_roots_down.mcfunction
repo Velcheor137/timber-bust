@@ -1,0 +1,9 @@
+execute positioned ~ ~-1 ~ if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~ ~-1 ~1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~ ~-1 ~-1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~1 ~-1 ~ if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~1 ~-1 ~1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~1 ~-1 ~-1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~-1 ~-1 ~ if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~-1 ~-1 ~1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root
+execute positioned ~-1 ~-1 ~-1 if block ~ ~ ~ minecraft:mangrove_roots unless entity @e[type=minecraft:marker,tag=timber_root,distance=...1,limit=1] run function timber:algorithm/tree/roots/root

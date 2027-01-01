@@ -1,0 +1,18 @@
+name: Релиз
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Сборка и публикация
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive="TimberBust-${GITHUB_REF_NAME#v}.zip"
+          git archive --format=zip -o "$archive" HEAD -- data 101 pack.mcmeta pack.png LICENSE README.md
+          gh release create "$GITHUB_REF_NAME" "$archive" --title "Timber Bust ${GITHUB_REF_NAME#v}" --notes "Датапак для Minecraft Java 26.1–26.4.1: одно сломанное бревно валит всё дерево, в том числе большие сросшиеся посадки. Форк Timber (Moggla, LGPL-3.0). Удалите старый архив Timber из папки datapacks, положите туда этот, не распаковывая, и выполните /reload."

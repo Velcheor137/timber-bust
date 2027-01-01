@@ -1,5 +1,8 @@
 # reset
 scoreboard players set tree_size timber 0
+# the search for fungi runs in one tick
+scoreboard players operation max_fungus_size timber = max_tree_size timber
+execute if score max_fungus_size timber matches 556.. run scoreboard players set max_fungus_size timber 555
 kill @e[type=minecraft:marker,tag=timber_leaves_found]
 kill @e[type=minecraft:marker,tag=timber_log,tag=!timber_destroy]
 kill @e[type=minecraft:marker,tag=timber_leaf,tag=!timber_destroy]

@@ -1,4 +1,5 @@
 scoreboard players set running timber 0
+function timber:job/end
 
 # remove markers
 execute if score chop_fungi timber matches 1.. run kill @e[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{Tags:["timber_location"]}}}}]

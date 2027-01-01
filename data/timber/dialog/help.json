@@ -7,7 +7,7 @@
     "contents": [
       "",
       {
-        "text": "Version v8.1.0",
+        "text": "Timber Bust v1.0.0, a fork of Timber v8.1.1 by Moggla",
         "color": "#724E21"
       },
       "\n\n",
@@ -44,7 +44,7 @@
       "label": "Check for New Updates",
       "action": {
         "type": "minecraft:open_url",
-        "url": "https://github.com/Moggla/Timber-Datapack/releases"
+        "url": "https://github.com/Velcheor137/timber-bust/releases"
       }
     },
     {

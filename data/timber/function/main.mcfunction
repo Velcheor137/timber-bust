@@ -1,6 +1,12 @@
 # loop (not in minecraft:tick in order to stop it after uninstall)
 schedule function timber:main 1t
 
+# logs and leaves per tick for all trees together
+scoreboard players operation budget timber = blocks_per_tick timber
+# a tree that was too big for the last tick
+execute if score job timber matches 1.. run function timber:job/tick
+execute if score job timber matches 0 as @a[scores={timber_wait=1..},limit=1] at @s run function timber:job/next
+
 # if any kind of axe is used
 function timber:axes/scan
 

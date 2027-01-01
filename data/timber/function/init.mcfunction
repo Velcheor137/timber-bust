@@ -13,6 +13,7 @@ scoreboard objectives add timber_menu dummy
 scoreboard objectives add timber_disabled dummy
 scoreboard objectives remove timber_prsistent
 scoreboard objectives add timber_persistent dummy
+scoreboard objectives add timber_wait dummy
 scoreboard objectives add timber_bench dummy
 
 scoreboard players reset * TimberSettings
@@ -27,6 +28,11 @@ function timber:settings/default_values
 # axes (they are registered with the same function that is offered to other datapacks)
 function timber:axes/init
 scoreboard players set running timber 0
+scoreboard players set #3 timber 3
+scoreboard players set #4 timber 4
+scoreboard players set #7 timber 7
+scoreboard players set blocks_per_tick timber 200
+function timber:job/end
 
 # start optional loops
 execute if score plant_sapling timber matches 1.. run function timber:autoplant/loop

@@ -8,6 +8,12 @@ schedule clear timber:slow_chop/loop
 schedule clear timber:utils/check_server
 schedule clear timber:utils/reset
 
+# stop the tree that is being chopped
+function timber:job/end
+data remove storage timber:job tool
+data remove storage timber:job buffer
+data remove storage timber:job tool_now
+
 # remove stored data
 data remove storage timber:settings dialog
 data remove storage timber:slow_chop blocks_per_chop
@@ -28,9 +34,11 @@ scoreboard objectives remove TimberSetLeaves
 scoreboard objectives remove timber_menu
 scoreboard objectives remove timber_disabled
 scoreboard objectives remove timber_persistent
+scoreboard objectives remove timber_wait
 scoreboard objectives remove timber_bench
 
 # remove markers
 kill @e[type=minecraft:marker,tag=timber_slow_chop]
+kill @e[type=minecraft:marker,tag=timber_wait]
 kill @e[type=minecraft:marker,tag=timber_destroy]
 kill @e[type=minecraft:armor_stand,tag=timber_tool]

@@ -1,0 +1,12 @@
+# remove markers
+execute if score chop_fungi timber matches 1.. run kill @e[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{Tags:["timber_location"]}}}}]
+execute if score chop_fungi timber matches 1.. run clear @s knowledge_book[minecraft:custom_data={Tags:["timber_location"]}]
+kill @e[type=minecraft:marker,tag=timber_tree,tag=!timber_slow_chop]
+kill @e[type=minecraft:marker,tag=timber_log,tag=!timber_destroy]
+kill @e[type=minecraft:marker,tag=timber_leaf,tag=!timber_destroy]
+kill @e[type=minecraft:marker,tag=timber_root,tag=!timber_destroy]
+kill @e[type=minecraft:marker,tag=timber_stem,tag=!timber_destroy]
+kill @e[type=minecraft:marker,tag=timber_cap,tag=!timber_destroy]
+kill @e[type=minecraft:marker,tag=timber_leaves_found]
+kill @e[type=minecraft:marker,tag=timber_leaf_distance]
+kill @e[type=minecraft:marker,tag=timber_other_stem]

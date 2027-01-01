@@ -1,9 +1,9 @@
 {
     "pack": {
-        "description": "Timber Datapack allows you to instantly chop down a tree just by breaking one log", 
+        "description": "Timber Bust: break one log and the whole tree comes down, even big forests that grew together. Fork of Timber by Moggla", 
         "pack_format": 121.0, 
         "min_format": 101.0,
-        "max_format": 121.0
+        "max_format": 129.0
     },
     "overlays": {
         "entries": [

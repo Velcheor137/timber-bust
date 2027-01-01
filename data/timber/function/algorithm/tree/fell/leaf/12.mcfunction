@@ -1,0 +1,4 @@
+execute if block ~ ~ ~ #minecraft:leaves[distance=13] run return run function timber:algorithm/tree/fell/break_leaf/13
+execute if block ~ ~ ~ #minecraft:leaves[distance=14] run return run function timber:algorithm/tree/fell/break_leaf/14
+# always destroy mangrove sapling
+execute if block ~ ~ ~ minecraft:mangrove_propagule run function timber:algorithm/tree/fell/break_leaf_block
