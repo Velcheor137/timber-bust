@@ -1,0 +1,47 @@
+name: Publish to Modrinth
+
+# Runs whenever a GitHub Release is published and uploads that release as a new Modrinth version.
+# .github/mc-version-range.txt holds the two Minecraft versions (lowest, highest) this build supports; update it
+# in the same commit where pack.mcmeta's max_format (or min_format) changes.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write   # to attach the zip to the GitHub release
+
+jobs:
+  publish:
+    name: Publish to Modrinth
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build the datapack zip
+        run: git archive --format=zip -o "Timber-${{ github.event.release.tag_name }}.zip" HEAD -- data 101 pack.mcmeta pack.png LICENSE README.md
+
+      - name: Attach the zip to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" "Timber-${{ github.event.release.tag_name }}.zip" --repo "$GITHUB_REPOSITORY"
+
+      - name: Read the supported Minecraft version range
+        id: versions
+        run: |
+          MIN=$(sed -n '1p' .github/mc-version-range.txt)
+          MAX=$(sed -n '2p' .github/mc-version-range.txt)
+          echo "range=[$MIN,$MAX]" >> "$GITHUB_OUTPUT"
+
+      - uses: Kira-NT/mc-publish@v3
+        with:
+          modrinth-id: gy7p6YNM
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          files: Timber-${{ github.event.release.tag_name }}.zip
+          name: ${{ github.event.release.name }}
+          version: ${{ github.event.release.tag_name }}
+          version-type: release
+          # Featuring makes mc-publish edit the older versions afterwards, which needs the token scope "Write versions".
+          modrinth-featured: false
+          changelog: ${{ github.event.release.body }}
+          loaders: datapack
+          game-versions: ${{ steps.versions.outputs.range }}
